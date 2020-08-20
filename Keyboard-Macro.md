@@ -56,7 +56,7 @@ def macro_handler(dev, n, is_down):
         t = time.time()
         dt = 0.01                   # seconds
         while dev.scan() < 2:
-            if time.monotonic_ns() > t:
+            if time.time() > t:
                 dev.send_text('hello, world\n')
                 t += dt
 ```
