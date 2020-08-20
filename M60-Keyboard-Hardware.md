@@ -1,6 +1,7 @@
 ## Specs
-| Core Module     | nRF52840, Arm Cortex-M4F, 64MHz, 256KB RAM, 1MB FLASH, 8MB QSPI Flash Memory, M.2 KEY-E                 |
+|                 | M60 Keyboard                                                                                            |
 |-----------------|---------------------------------------------------------------------------------------------------------|
+| Core Module     | nRF52840, Arm Cortex-M4F, 64MHz, 256KB RAM, 1MB FLASH, 8MB QSPI Flash Memory, M.2 KEY-E                 |
 | Wireless        | Bluetooth Low Energy 5.0, NFC                                                                           |
 | USB             | Type-C                                                                                                  |
 | Layout          | 60% (61 Keys)                                                                                           |
@@ -26,7 +27,7 @@ The pins of 8x8 keyboard matrix:
 + When powered by a battery, the keyboard is on if the ON/OFF button is pressed or `P0_28` is low.
 
 ## Button
-The ON/OFF Button is at the back of the keyboard.
+The ON/OFF Button is at the back of the keyboard. It is connected to `P0_27`.
 
 ## LEDs on M.2
 | LEDs           |  Pin  |
@@ -38,5 +39,17 @@ The ON/OFF Button is at the back of the keyboard.
 ## RGB LEDs Matrix
 The RGB LEDs Matrix has 64 RGB LEDs and is driven by IS32FL3733.
 
+| name           |  Pin  |     note      |
+|--------------- | ------| --------------|
+| Power          | P1_4  | 1: on, 0: off |
+| I2C SDA        | P1_5  |               |
+| I2C SCL        | P1_6  |               |
+| Interrupt      | P1_7  |               |
 
+
+## Battery
+| name           |  Pin  |     note      |
+|--------------- | ------| --------------|
+| Charging       | P0_3  | 0: charging   |
+| Voltage        | P0_2  | AIN0          |
 
