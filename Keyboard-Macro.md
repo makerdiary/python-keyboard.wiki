@@ -47,5 +47,20 @@ def macro_handler(dev, n, is_down):
                 dev.send_text(line)
 ```
 
+## Repeated typing
+Use a macro to trigger a repeated sequence of typing until a new key is pressed.
+
+```python
+def macro_handler(dev, n, is_down):
+    if n == 0 and not is_down:
+        t = time.time()
+        dt = 0.01                   # seconds
+        while dev.scan() < 2:
+            if time.monotonic_ns() > t:
+                dev.send_text('hello, world\n')
+                t += dt
+```
+
+
 
 
