@@ -17,14 +17,14 @@
 ## Keyboard Matrix
 The pins of 8x8 keyboard matrix:
 
-|     | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  |
-|-----|----|----|----|----|----|----|----|----|
-| ROW | 5  | 6  | 7  | 8  | 41 | 40 | 12 | 11 |
-| COL | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+|     | 1     | 2     | 3     | 4     | 5     | 6     | 7     | 8     |
+|-----|-------|-------|-------|-------|-------|-------|-------|-------|
+| ROW | P0_05 | P0_06 | P0_07 | P0_08 | P1_09 | P1_08 | P0_12 | P0_11 |
+| COL | P0_19 | P0_20 | P0_21 | P0_22 | P0_23 | P0_24 | P0_25 | P0_26 |
 
 ## Power
 + When powered by USB, the keyboard is always on.
-+ When powered by a battery, the keyboard is on if the ON/OFF button is pressed or `P0_28` is low.
++ When powered by a battery, the keyboard is on if the ON/OFF button is pressed or pin `P0_28` outputs `0`.
 
 ## Button
 The ON/OFF Button is at the back of the keyboard. It is connected to `P0_27`.
@@ -39,17 +39,17 @@ The ON/OFF Button is at the back of the keyboard. It is connected to `P0_27`.
 ## RGB LEDs Matrix
 The RGB LEDs Matrix has 64 RGB LEDs and is driven by IS32FL3733.
 
-| name           |  Pin  |     note      |
-|--------------- | ------| --------------|
-| Power          | P1_4  | 1: on, 0: off |
-| I2C SDA        | P1_5  |               |
-| I2C SCL        | P1_6  |               |
-| Interrupt      | P1_7  |               |
+| name           |  Pin   |     note      |
+|--------------- | -------| --------------|
+| Power          | P1_04  | 1: on, 0: off |
+| I2C SDA        | P1_05  |               |
+| I2C SCL        | P1_06  |               |
+| Interrupt      | P1_07  |               |
 
 
 ## Battery
-| name           |  Pin  |     note      |
-|--------------- | ------| --------------|
-| Charging       | P0_3  | 0: charging   |
-| Voltage        | P0_2  | AIN0          |
+| name           |  Pin   |     note      |
+|--------------- | -------| --------------|
+| Charging       | P0_03  | 0: charging   |
+| Voltage        | P0_02  | AIN0          |
 
