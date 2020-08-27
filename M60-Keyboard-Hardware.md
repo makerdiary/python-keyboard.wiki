@@ -1,7 +1,7 @@
 ## Specs
 |                 | M60 Keyboard                                                                                            |
 |-----------------|---------------------------------------------------------------------------------------------------------|
-| Core Module     | nRF52840, Arm Cortex-M4F, 64MHz, 256KB RAM, 1MB FLASH, 8MB QSPI Flash Memory, M.2 KEY-E                 |
+| Core Module     | nRF52840, Arm Cortex-M4F, 64MHz, 256KB RAM, 1MB FLASH, 8MB QSPI Flash, M.2 KEY-E                 |
 | Wireless        | Bluetooth Low Energy 5.0, NFC                                                                           |
 | USB             | Type-C                                                                                                  |
 | Layout          | 60% (61 Keys)                                                                                           |
