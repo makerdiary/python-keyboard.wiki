@@ -1,4 +1,4 @@
-A Pair-Keys, a pair of keys, is two keys are pressed simultaneously (interval less than 25ms), which can be used to execute a custom function.
+A Pair-Keys, a pair of keys, is that two keys are pressed simultaneously (interval less than 10ms), which can be used to execute a pre-defined function.
 It is similar to Macro. While, pair-keys doesn't have a released event.
 
 ```python
@@ -17,26 +17,21 @@ keyboard.keymap = (
     ),
 )
 
+
+# ESC(0)    1(1)   2(2)   3(3)   4(4)   5(5)   6(6)   7(7)   8(8)   9(9)   0(10)  -(11)  =(12)  BACKSPACE(13)
+# TAB(27)   Q(26)  W(25)  E(24)  R(23)  T(22)  Y(21)  U(20)  I(19)  O(18)  P(17)  [(16)  ](15)   \(14)
+# CAPS(28)  A(29)  S(30)  D(31)  F(32)  G(33)  H(34)  J(35)  K(36)  L(37)  ;(38)  "(39)      ENTER(40)
+#LSHIFT(52) Z(51)  X(50)  C(49)  V(48)  B(47)  N(46)  M(45)  ,(44)  .(43)  /(42)            RSHIFT(41)
+# LCTRL(53)  LGUI(54)  LALT(55)               SPACE(56)          RALT(57)  MENU(58)  Fn(59)  RCTRL(60)
+
+# Indexes of Pairs: J & K, U & I
+keyboard.pairs = [{35, 36}, {20, 19}]
+
 def pairs_handler(dev, n):
     dev.send_text('You just triggered pair keys #{}\n'.format(n))
         
 keyboard.pairs_handler = pairs_handler
 
-# ESC   1   2   3   4   5   6   7   8   9   0   -   =  BACKSPACE
-# TAB   Q   W   E   R   T   Y   U   I   O   P   [   ]   |
-# CAPS  A   S   D   F   G   H   J   K   L   ;   "      ENTER
-#LSHIFT Z   X   C   V   B   N   M   ,   .   /         RSHIFT
-# LCTRL LGUI LALT          SPACE         RALT MENU  L1 RCTRL
-#
-#   0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13,
-#   27,26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14,
-#   28,29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39,     40,
-#   52,51, 50, 49, 48, 47, 46, 45, 44, 43, 42,         41,
-#   53,  54, 55,             56,           57, 58, 59, 60
-
-
-# Pairs: J & K, U & I. It requires the index of a key
-keyboard.pairs = [{35, 36}, {20, 19}]
 keyboard.run()
 ```
 
