@@ -7,7 +7,7 @@
 | Layout          | 60% (61 Keys)                                                                                           |
 | Hot-Swappable   | Yes                                                                                                     |
 | Switch Option   | Cherry MX compatible Switches                                                                           |
-| Backlight       | 64 RGB LEDs, IS32FL3733                                                                                 |
+| Backlight       | 64 RGB LEDs, IS31FL3733                                                                                 |
 |Battery Connector| JST 1.25mm 3-Pin                                                                                        |
 | RF Antennas     | 2.4GHz Cabled PCB Antenna, NFC Cabled PCB Antenna                                                       |
 | Dimensions      | 285 mm x 94.6 mm                                                                                        |
@@ -37,7 +37,7 @@ The ON/OFF Button is at the back of the keyboard. It is connected to `P0_27`.
 | Blue LED       | P0_31 |
 
 ## RGB LEDs Matrix
-The RGB LEDs Matrix has 64 RGB LEDs and is driven by IS32FL3733.
+The RGB LEDs Matrix has 64 RGB LEDs and is driven by IS31FL3733.
 
 | name           |  Pin   |     note      |
 |--------------- | -------| --------------|
